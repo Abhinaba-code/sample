@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "template-ecommerce",
+      "description": "E-commerce Store",
+      "imageUrl": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxvbmxpbmUlMjBzaG9wfGVufDB8fHx8MTc2MzM4OTQ4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "online shop"
+    },
+    {
+      "id": "template-saas",
+      "description": "SaaS Dashboard",
+      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbmFseXRpY3MlMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzYzMzc2NzI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "analytics dashboard"
+    },
+    {
+      "id": "template-portfolio",
+      "description": "Creative Portfolio",
+      "imageUrl": "https://images.unsplash.com/photo-1649000808933-1f4aac7cad9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkZXNpZ25lciUyMHBvcnRmb2xpb3xlbnwwfHx8fDE3NjMzODk0ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "designer portfolio"
+    },
+    {
+      "id": "template-blog",
+      "description": "Modern Blog",
+      "imageUrl": "https://images.unsplash.com/photo-1750816204148-5d02aff367cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHVibGlzaGluZyUyMHBsYXRmb3JtfGVufDB8fHx8MTc2MzMwNDU4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "publishing platform"
+    }
+  ]
 }
